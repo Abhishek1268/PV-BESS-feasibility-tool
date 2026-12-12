@@ -53,7 +53,7 @@ with tab1:
     total_load   = hourly['load_kw'].sum()
     pv_to_load   = hourly['pv_to_load'].sum()
     bess_to_load = hourly['bess_to_load'].sum()
-    grid_import  = hourly['grid_import_kwh'].sum()
+    grid_import  = hourly['grid_to_load'].sum()
     pv_to_bess   = hourly['pv_to_bess'].sum()
     pv_to_grid   = hourly['pv_to_grid'].sum()
     grid_to_bess = hourly['grid_to_bess'].sum()
@@ -76,7 +76,7 @@ with tab1:
         monthly_grp = monthly.groupby('month').agg(
             pv_to_load=('pv_to_load','sum'),
             bess_to_load=('bess_to_load','sum'),
-            grid_import=('grid_import_kwh','sum')
+            grid_import=('grid_to_load','sum')
         ).reset_index()
 
         fig2 = go.Figure()
