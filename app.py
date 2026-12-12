@@ -34,12 +34,15 @@ st.caption("100 kWp PV + 200 kWh LFP BESS | Ansbach, Germany | 2023 data")
 st.divider()
 
 # ── KPI row ────────────────────────────────────────────────────
-col1, col2, col3, col4, col5 = st.columns(5)
-col1.metric("Year-1 Savings", f"€{summary['annual_savings_eur'].iloc[0]:,.0f}")
+net_profit_20y = cashflow['cumulative'].iloc[-1]
+
+col1, col2, col3, col4, col5, col6 = st.columns(6)
+col1.metric("Year-1 Savings",    f"€{summary['annual_savings_eur'].iloc[0]:,.0f}")
 col2.metric("Self-Sufficiency",  f"{summary['self_sufficiency_pct'].iloc[0]:.1f}%")
-col3.metric("NPV (20yr)",        f"€{summary['npv_eur'].iloc[0]:,.0f}")
-col4.metric("IRR",               f"{summary['irr_pct'].iloc[0]:.1f}%")
-col5.metric("Simple Payback",    f"{summary['simple_payback_yr'].iloc[0]:.1f} yrs")
+col3.metric("20-Year Net Profit", f"€{net_profit_20y:,.0f}")
+col4.metric("NPV (20yr, 5%)",    f"€{summary['npv_eur'].iloc[0]:,.0f}")
+col5.metric("IRR",               f"{summary['irr_pct'].iloc[0]:.1f}%")
+col6.metric("Simple Payback",    f"{summary['simple_payback_yr'].iloc[0]:.1f} yrs")
 
 st.divider()
 
