@@ -135,3 +135,12 @@ with tab3:
         yaxis2=dict(title='SoC %', overlaying='y', side='right', range=[0, 100])
     )
     st.plotly_chart(fig4, use_container_width=True)
+
+# ── Footer ─────────────────────────────────────────────────────
+st.divider()
+st.caption(
+    "Built by Abhishekkumar Panchal, M.Eng. Smart Energy Systems | "
+    "[LinkedIn](https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal) | "
+    "[GitHub](https://github.com/Abhishek1268/PV-BESS-feasibility-tool) | "
+    "abhishekpanchal3041@gmail.com"
+)
