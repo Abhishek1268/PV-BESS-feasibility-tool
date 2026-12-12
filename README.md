@@ -24,6 +24,7 @@ Interactive techno-economic model for a commercial rooftop PV system with an LFP
 - Annual savings: 22,183 EUR (50.5% below the grid-only bill)
 - Self-sufficiency: 59.0%
 - NPV: NPV: 114,520 EUR, IRR: 11.6%, simple payback: 8.6 years
+- 20-year net cash profit: 299,462 EUR before tax (nominal)
 
 ## Limitations
 - The OpenEI building profile is a US (Colorado) reference building. It was scaled to 25% to fit the system size (about 175 MWh per year), so the load shape is illustrative and not a measured German site.
