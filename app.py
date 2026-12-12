@@ -35,7 +35,7 @@ st.divider()
 
 # ── KPI row ────────────────────────────────────────────────────
 col1, col2, col3, col4, col5 = st.columns(5)
-col1.metric("Annual Savings",    f"€{summary['annual_savings_eur'].iloc[0]:,.0f}")
+col1.metric("Year-1 Savings", f"€{summary['annual_savings_eur'].iloc[0]:,.0f}")
 col2.metric("Self-Sufficiency",  f"{summary['self_sufficiency_pct'].iloc[0]:.1f}%")
 col3.metric("NPV (20yr)",        f"€{summary['npv_eur'].iloc[0]:,.0f}")
 col4.metric("IRR",               f"{summary['irr_pct'].iloc[0]:.1f}%")
