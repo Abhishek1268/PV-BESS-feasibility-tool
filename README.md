@@ -42,7 +42,7 @@ Interactive techno-economic model for a commercial rooftop PV system with an LFP
     streamlit run app.py
 
 ## Author
-Abhishekkumar Panchal, M.Eng. Smart Energy Systems, Hochschule Ansbach
+Abhishekkumar Prakashkumar Panchal, M.Eng. Smart Energy Systems, Hochschule Ansbach, Germany
 - Email: abhishekpanchal3041@gmail.com
 - LinkedIn: https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal
 - GitHub: https://github.com/Abhishek1268
