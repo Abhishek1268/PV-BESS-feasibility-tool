@@ -139,7 +139,7 @@ with tab3:
 # ── Footer ─────────────────────────────────────────────────────
 st.divider()
 st.caption(
-    "Built by Abhishekkumar Panchal, M.Eng. Smart Energy Systems | "
+    "Built by Abhishekkumar Prakashkumar Panchal, M.Eng. Smart Energy Systems | "
     "[LinkedIn](https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal) | "
     "[GitHub](https://github.com/Abhishek1268/PV-BESS-feasibility-tool) | "
     "abhishekpanchal3041@gmail.com"
